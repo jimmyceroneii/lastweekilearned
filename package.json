@@ -6,5 +6,8 @@
   "scripts": {},
   "repository": "git@github.com:jimmyceroneii/lastweekilearned.git",
   "author": "jimmyceroneii",
-  "license": "MIT"
+  "license": "MIT",
+  "dependencies": {
+    "varlock": "^1.26.0"
+  }
 }
