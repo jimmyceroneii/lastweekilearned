@@ -2,12 +2,18 @@
   "name": "lastweekilearned",
   "version": "1.0.0",
   "description": "A tiny blog for my thoughts",
-  "main": "index.js",
+  "main": "index.ts",
   "scripts": {},
   "repository": "git@github.com:jimmyceroneii/lastweekilearned.git",
   "author": "jimmyceroneii",
   "license": "MIT",
   "dependencies": {
+    "@pulumi/digitalocean": "^4.88.0",
+    "@pulumi/pulumi": "^3.282.0",
     "varlock": "^1.26.0"
+  },
+  "devDependencies": {
+    "oxlint": "^1.99.0",
+    "typescript": "^7.1.2"
   }
 }
