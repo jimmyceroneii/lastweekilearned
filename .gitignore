@@ -112,3 +112,7 @@ yarn-error.log
 
 env.d.ts
 .env.*.local
+
+ghost-local/
+
+.DS_Store
