@@ -1,15 +1,15 @@
 # lastweekilearned
 My little blog and experiments that go with it. 
 
-## Note
-When you break the permissions on the server, this fixes them: 
+## Setup
 
-```
-# Reset web server directory and file permissions
-sudo chown -R www-data:www-data /var/www/lastweekilearned.com/html
-sudo find /var/www/lastweekilearned.com/html -type d -exec chmod 755 {} \;
-sudo find /var/www/lastweekilearned.com/html -type f -exec chmod 644 {} \;
+Eventually want to turn these into more of a script... But for now, assuming Digital Ocean:
 
-# Reset parent directory permissions
-sudo chmod 755 /var /var/www /var/www/lastweekilearned.com
-```
+- Configure Pulumi
+  - Digital Ocean: https://www.pulumi.com/registry/packages/digitalocean/ 
+  - Assumes local DIY backend: https://www.pulumi.com/docs/iac/operations/stack-management/using-a-diy-backend/
+- Deploy with Pulumi: `pulumi preview` then `pulumi up`
+- DigitalOcean Setup
+  - Setup `doctl` locally: https://docs.digitalocean.com/reference/doctl/how-to/install/
+  - Setup `ssh` for accessing the droplet: https://docs.digitalocean.com/platform/teams/how-to/upload-ssh-keys/
+- Ghost Setup: https://docs.ghost.org/install/ubuntu
