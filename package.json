@@ -8,6 +8,7 @@
   "author": "jimmyceroneii",
   "license": "MIT",
   "dependencies": {
+    "@pulumi/cloudflare": "^6.25.0",
     "@pulumi/digitalocean": "^4.88.0",
     "@pulumi/pulumi": "^3.282.0",
     "varlock": "^1.26.0"
